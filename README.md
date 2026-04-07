@@ -1,7 +1,6 @@
 # ☕ CryptoBrew - Web3 Coffee Support Platform
 
 <div align="center">
-  <img src="https://cdn.discordapp.com/attachments/918024642860548126/1123089434007580713/mobile_4.png" width="800" alt="CryptoBrew Banner">
   
   <p align="center">
     <img src="https://img.shields.io/github/stars/noelregis718/cryptoBrew?style=for-the-badge&color=806DFF" alt="GitHub stars">
@@ -48,23 +47,6 @@
 
 ---
 
-## 📸 Screenshots
-
-<table align="center">
-  <tr>
-    <td align="center"><b>Landing Page</b></td>
-    <td align="center"><b>Past Brews</b></td>
-    <td align="center"><b>Connect Wallet</b></td>
-  </tr>
-  <tr>
-    <td><img src="https://cdn.discordapp.com/attachments/918024642860548126/1123089434007580713/mobile_4.png" width="300"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/918024642860548126/1123089433617514609/mobile_5.png" width="300"></td>
-    <td><img src="https://cdn.discordapp.com/attachments/918024642860548126/1123089433344872458/mobile_6.png" width="300"></td>
-  </tr>
-</table>
-
----
-
 ## 🚀 Getting Started
 
 Follow these steps to set up the project locally.
@@ -87,8 +69,8 @@ NEXT_PUBLIC_PRIVATE_KEY=your_wallet_private_key
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/noelregis718/cryptoBrew
-   cd cryptoBrew
+   git clone https://github.com/noelregis718/Crypto-Arena
+   cd Crypto-Arena
    ```
 
 2. **Install dependencies**
