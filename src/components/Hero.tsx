@@ -1,16 +1,14 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import me from '/public/assets/me.jpg'
+import me from '../../public/assets/me.jpg'
 import { AiOutlineTwitter, AiOutlineGithub, AiOutlineMail } from 'react-icons/ai'
 import { FaLinkedinIn } from 'react-icons/fa'
 
 const Hero = () => {
 
   const socials = [
-    { logo: <AiOutlineTwitter/>, link: 'https://twitter.com/it_aint_kevin' },
-    { logo: <FaLinkedinIn/>, link: 'https://www.linkedin.com/in/itaintkevin' },
-    { logo: <AiOutlineGithub/>, link: 'https://github.com/itaintkevin' },
-    { logo: <AiOutlineMail/>, link: 'mailto:kevinjacobdev@gmail.com' },
+    { logo: <AiOutlineGithub/>, link: 'https://github.com/noelregis718' },
+    { logo: <AiOutlineMail/>, link: 'mailto:noelregis718@gmail.com' },
   ];
 
   return (
@@ -19,7 +17,7 @@ const Hero = () => {
         <Image className="rounded-full border-4 border-white" src={me} alt="My Profile Picture" />
       </div>
       <h1 className='lg:text-5xl text-4xl font-bold mt-5'>
-        Hey! I am Kevin Paul
+        Hey! I am Noel Regis
       </h1>
       <p className='text-xl font-semibold mt-5'>
         Full Stack Developer. <br/>

@@ -6,15 +6,13 @@ import {
 	AiOutlineMail,
 } from 'react-icons/ai';
 import { FaLinkedinIn } from 'react-icons/fa';
-import me from '/public/assets/me.jpg'
+import me from '../../public/assets/me.jpg'
 
 const Footer = () => {
 
   const socials = [
-    { logo: <AiOutlineTwitter/>, link: 'https://twitter.com/it_aint_kevin' },
-    { logo: <FaLinkedinIn/>, link: 'https://www.linkedin.com/in/itaintkevin' },
-    { logo: <AiOutlineGithub/>, link: 'https://github.com/itaintkevin' },
-    { logo: <AiOutlineMail/>, link: 'mailto:kevinjacobdev@gmail.com' },
+    { logo: <AiOutlineGithub/>, link: 'https://github.com/noelregis718' },
+    { logo: <AiOutlineMail/>, link: 'mailto:noelregis718@gmail.com' },
 ];
 
 	return (
@@ -22,13 +20,13 @@ const Footer = () => {
 			<div className='flex flex-col min-[430px]:flex-row justify-between py-10 px-2'>
 				<div>
 					<div className='mb-3 flex items-center'>
-            <Image className="w-10 h-10 rounded-full mr-2" src={me} alt="Kevin Paul"/>
+            <Image className="w-10 h-10 rounded-full mr-2" src={me} alt="Noel Regis"/>
 						<Link className='text-xl font-semibold' href='/'>
-							Kevin Paul
+							Noel Regis
 						</Link>
 					</div>
 					<div className='text-sm'>
-						<p>Copyright &copy; 2023 Kevin Paul</p>
+						<p>Copyright &copy; 2026 Noel Regis</p>
 						<p>All rights reserved.</p>
 					</div>
 				</div>
